@@ -13,6 +13,7 @@ import { AnimatePresence, motion } from "framer-motion";
 export default function Home() {
   const [isOpened, setIsOpened] = useState(false);
 
+  // Only one page needed
   return (
     <main className="min-h-screen">
       <AnimatePresence mode="wait">
